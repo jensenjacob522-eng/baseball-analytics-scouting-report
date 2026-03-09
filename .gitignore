@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.vscode/
+
+data/*
+!data/raw_mookie_betts_batter_605141_2024-04-01_to_2024-09-30.csv
+
+outputs/*
+!outputs/mookie_betts_report_clean.pdf
+!outputs/mookie_betts_all_pitches_heatmap.png
+!outputs/mookie_betts_location_all.png
+!outputs/mookie_betts_sequences.csv
+!outputs/mookie_betts_expected_outcomes_summary.csv
